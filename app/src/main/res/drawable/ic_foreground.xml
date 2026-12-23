@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A cloud base with a lowered wall cloud below it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#F3EAD6" android:pathData="M26,40h56v9H26z" />
+    <path android:fillColor="#FFB02E" android:pathData="M36,53h36l-5,9H41z" />
+    <path android:fillColor="#E4372D" android:pathData="M44,66h20l-6,9h-8z" />
+</vector>

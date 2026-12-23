@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="radar"
+        android:enabled="true"
+        android:icon="@drawable/ic_radar"
+        android:shortcutShortLabel="@string/radar">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="app.wallcloud"
+            android:targetClass="app.wallcloud.MainActivity">
+            <extra android:name="view" android:value="radar" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="forecast"
+        android:enabled="true"
+        android:icon="@drawable/ic_forecast"
+        android:shortcutShortLabel="@string/forecast">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="app.wallcloud"
+            android:targetClass="app.wallcloud.MainActivity">
+            <extra android:name="view" android:value="forecast" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="alerts"
+        android:enabled="true"
+        android:icon="@drawable/ic_alerts"
+        android:shortcutShortLabel="@string/alerts">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="app.wallcloud"
+            android:targetClass="app.wallcloud.MainActivity">
+            <extra android:name="view" android:value="alerts" />
+        </intent>
+    </shortcut>
+</shortcuts>
